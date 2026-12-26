@@ -149,7 +149,7 @@ Shows the title, body and date of each note in `item_note.xml`. `DiffUtil` redra
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/pugazh-ppk/Memo-Flow.git
+   git clone https://github.com/YUVARAJESHWARI-S/MemoFlow.git
    ```
 2. Open the folder in Android Studio.
 3. Use JDK 17 for Gradle.
